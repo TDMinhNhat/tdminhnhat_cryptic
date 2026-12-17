@@ -13,3 +13,5 @@
 
 # Intellij IDEA
 .idea/
+.env
+articles/
